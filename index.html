@@ -4,6 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Living Lab</title>
+
+    <!-- Google Font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+
+    <style>
+      .font-sora{
+        font-family: "Sora", sans-serif;
+      }
+    </style>
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -12,21 +24,81 @@
         extend: {
           colors: {
             clifford: '#da373d',
+            'bg-btn-primary': '#179800',
+            'bg-background-primary': '#EFEBE3',
+            'green-btn': '#179800',
           }
         }
       }
     }
     </script>
+
     <!-- DaisyUI CDN -->
      <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" /><script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
      <!-- Font Awesome CDN -->
       <script src="https://kit.fontawesome.com/5524a4a3b2.js" crossorigin="anonymous"></script>
 
 
 </head>
-<body>
+<body class="font-sora">
     
-    <header>
+    <header class="bg-gradient-to-b from-[#FFFFFF] to-[#ece7db] md:container mx-auto">
+
+      <!-- NavBar -->
+       <div class="navbar justify-around">
+
+      <!-- Navbar Logo & Menu bar -->
+  <div class="flex justify-between w-full p-2">
+
+    <!-- Navbar Logo -->
+    <div class="lg:mt-3">
+      <a><img class="hover:cursor-pointer mb-3" src="./c2-assets/logo-header.png" alt=""></a>
+    </div>
+
+    <!-- Navbar Menu for small device -->
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a>Services</a></li>
+        <li><a>Products</a>
+          <ul class="p-2">
+            <li><a>Latest</a></li>
+            <li><a>Popular</a></li>
+          </ul>
+        </li>
+        <li><a>Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Navbar Links -->
+  <div class="navbar-center hidden lg:flex space-x-8 mr-20">
+    <ul class="menu menu-horizontal px-1">
+      <li><a>Product</a></li>
+      <li><a>Services</a></li>
+      <li><a>Contact Us</a></li>
+    </ul>
+  </div>
+
+  <!-- Navbar icons and buttons Container -->
+  <div class="hidden lg:flex space-x-6 items-center">
+
+      <!-- Navbar Icons -->
+  <div class="space-x-2 hidden lg:flex">
+    <i class="fa-solid fa-magnifying-glass hover:cursor-pointer"></i>
+    <i class="fa-solid fa-cart-shopping hover:cursor-pointer"></i>
+  </div>
+  <!-- Navbar Buttons -->
+  <div class="space-x-2 hidden lg:flex">
+    <a class="btn bg-white border border-green-500 text-black rounded-lg">Login</a>
+    <a class="btn bg-green-btn text-white rounded-lg">Register</a>
+  </div>
+ </div>
+</div>
+
 
     </header>
 
